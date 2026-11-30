@@ -1,5 +1,5 @@
-# BalloonMode
+# Balloon Mode for Beat Saber v1.44.1
 
-Beat Saber notes behave like helium balloons when hit. 
+Notes behave like helium balloons when hit. 
 
 Customizable floor bounce, burst or penetrate.
