@@ -1,0 +1,13 @@
+{
+  "id": "BalloonMode",
+  "name": "Balloon Mode",
+  "author": "Procedure1",
+  "version": "1.0.0",
+  "description": "Notes behave like helium balloons.",
+  "gameVersion": "1.44.1",
+  "dependsOn": {
+    "BSIPA": "^4.3.7",
+    "SiraUtil": "^3.3.1",
+    "BeatSaberMarkupLanguage": "^1.14.1"
+  }
+}
